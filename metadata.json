@@ -1,0 +1,5 @@
+{
+  "name": "Google Ads Analyzer",
+  "description": "Analyze Google Ads reports (CSV, Excel, Images) to get deep insights and AI-powered optimization suggestions.",
+  "requestFramePermissions": []
+}
